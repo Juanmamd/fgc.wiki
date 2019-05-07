@@ -1,6 +1,6 @@
 ## Technologies chosen by now
 * CoAP
-** In L1 and L2
+* * In L1 and L2
 ** Database caching in L2
 * MQTT
 ** Why use it, where use it
