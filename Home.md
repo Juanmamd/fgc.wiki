@@ -25,4 +25,4 @@ Main technologies and systems ([read about them](https://github.com/Juanmamd/fgc
 * Node-red on L2, deployed from L3 o even L4
 * Blockchain
 
-There is a lot of 
+There is a lot of [work to be done](https://github.com/Juanmamd/fgc/wiki/Work-to-be-done)
