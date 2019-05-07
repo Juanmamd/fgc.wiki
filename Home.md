@@ -16,7 +16,7 @@ Objectives:
 * Interoperatibility
 * Cloud agnostics
 
-Main technologies and systems:
+Main technologies and systems ([read about them](https://github.com/Juanmamd/fgc/wiki/Resources-and-references)):
 * FreeRTOS for L1
 * Linux for L2 and L3
 * COAP and MQTT for things communications and interlayer messaging
