@@ -1,4 +1,4 @@
-## Classficication according to their data and code size
+## Classification according to their data and code size
      +-------------+-----------------------+-------------------------+
      | Name        | data size (e.g., RAM) | code size (e.g., Flash) |
      +-------------+-----------------------+-------------------------+
