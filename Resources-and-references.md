@@ -1,0 +1,6 @@
+* [OCF Specification](https://openconnectivity.org/specs/OCF_2.0_Specification_Overview.pdf)
+* [CoAP Introduction](https://dzone.com/articles/coap-protocol-step-by-step-guide)
+* [CoAP Implementation Iotivity](https://iotivity.org/)
+* [CoAP service and objects structures](https://www.oneiota.org/)
+* [Zero Configuration](https://en.wikipedia.org/wiki/Zero-configuration_networking)
+* [CBOR - Concise object binary representation](https://cbor.io/)
