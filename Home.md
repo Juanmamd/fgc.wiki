@@ -1,1 +1,25 @@
-Welcome to the fgc wiki!
+Fog Computing Andalucia
+
+Brief system description
+Fog architecture based on 5 layers or levels:
+* Layer 0 (L0): Basic electronics. Very cheap components.
+* Layer 1 (L1): SOC and MCUs. Arduino and company. Some kind of communications. Energy and resource constraint.
+* Layer 2 (L2): SBC. Raspberry Pi and alternatives. Good communications. Better resources, not great anyway.
+* Layer 3 (L3): Real computers, MiniPC, local servers
+* Layer 4 (L4): Cloud
+
+Objectives:
+* Open Source
+* Security by design
+* Distributed and high availability by design
+* Best effort on autodiscovery and zero configuration
+* Interoperatibility
+* Cloud agnostics
+
+Main technologies and systems:
+* FreeRTOS for L1
+* Linux for L2 and L3
+* COAP and MQTT for things communications and interlayer messaging
+* Node-red on L2, deployed from L3 o even L4
+
+
