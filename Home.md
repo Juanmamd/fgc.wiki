@@ -21,5 +21,6 @@ Main technologies and systems:
 * Linux for L2 and L3
 * COAP and MQTT for things communications and interlayer messaging
 * Node-red on L2, deployed from L3 o even L4
+* Blockchain
 
 
