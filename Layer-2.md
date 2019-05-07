@@ -9,6 +9,9 @@
 # Software
 * Linux based operating system
 * Distributed computing micro kernel. Other distributed cluster to be evaluated
+* Node-Red
+** Deploy flow to L1
+** Maybe flows deployed from L3
 
 # Functions
 * Communications bridge (WIFI, zigbee, 4G, LoRA, BlueTooth, etc)
