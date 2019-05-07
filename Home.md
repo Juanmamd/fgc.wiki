@@ -1,7 +1,7 @@
 # Fog Computing Andalucia
 
 Brief system description
-Fog Computing Andalucia is a development project to improve actual state of the art in IoT (Internet of Things) with a fog computing architecture. It will provide two new layers of cheap objects, resource constraint, cooperative and distributed.
+Fog Computing Andalucia is a development project to improve actual state of the art in IoT (Internet of Things) with a fog computing architecture. It will provide two new layers of cheap objects, [resource constraint](https://github.com/Juanmamd/fgc/wiki/Constraint-device-classification), cooperative and distributed.
 
 Fog architecture based on 5 layers or levels:
 * Layer 0 (L0): Basic electronics. Very cheap components.
