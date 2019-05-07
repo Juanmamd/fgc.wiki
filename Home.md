@@ -3,8 +3,8 @@
 Brief system description
 Fog architecture based on 5 layers or levels:
 * Layer 0 (L0): Basic electronics. Very cheap components.
-* Layer 1 (L1): SOC and MCUs. Arduino and company. Some kind of communications. Energy and resource constraint.
-* Layer 2 (L2): SBC. Raspberry Pi and alternatives. Good communications. Better resources, not great anyway.
+* [Layer 1 (L1)](https://github.com/Juanmamd/fgc/wiki/Layer-1): SOC and MCUs. Arduino and company. Some kind of communications. Energy and resource constraint.
+* [Layer 2 (L2)](https://github.com/Juanmamd/fgc/wiki/Layer-2): SBC. Raspberry Pi and alternatives. Good communications. Better resources, not great anyway.
 * Layer 3 (L3): Real computers, MiniPC, local servers
 * Layer 4 (L4): Cloud
 
