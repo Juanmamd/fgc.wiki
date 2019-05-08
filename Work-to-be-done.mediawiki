@@ -17,3 +17,4 @@
 * Which blockchain to use
 * Develope an instruccions interpreter for FreeRTOS, so L1 can download and update function logic from L2/L3, avoiding a fixed way of doing things.
 * lwM2M?
+* Distributed filesystem
