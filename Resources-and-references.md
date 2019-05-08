@@ -5,3 +5,4 @@
 * [Zero Configuration](https://en.wikipedia.org/wiki/Zero-configuration_networking)
 * [CBOR - Concise object binary representation](https://cbor.io/)
 * [IoTivity Programming Guide](https://wiki.iotivity.org/initialize_setting) (CoAP implementation)
+* [Mongoose OS](https://mongoose-os.com)
