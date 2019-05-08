@@ -27,4 +27,4 @@ Main technologies and systems ([read about them](https://github.com/Juanmamd/fgc
 
 There is a lot of [work to be done](https://github.com/Juanmamd/fgc/wiki/Work-to-be-done)
 
-Visit our proves of concept, just rapid settings to test our ideas, not fully developed.
+Visit our [proves of concept](https://github.com/Juanmamd/fgc/wiki/Proves-of-concept), just rapid settings to test our ideas, not fully developed.
