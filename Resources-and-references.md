@@ -4,3 +4,4 @@
 * [CoAP service and objects structures](https://www.oneiota.org/)
 * [Zero Configuration](https://en.wikipedia.org/wiki/Zero-configuration_networking)
 * [CBOR - Concise object binary representation](https://cbor.io/)
+* [IoTivity Programming Guide](https://wiki.iotivity.org/initialize_setting)
