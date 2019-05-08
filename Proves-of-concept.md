@@ -1,1 +1,1 @@
-List of experitments and lab settings to prove some building bricks 
+List of experiments and lab settings to test some of the building bricks 
