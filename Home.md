@@ -26,4 +26,5 @@ Main technologies and systems ([read about them](https://github.com/Juanmamd/fgc
 * Blockchain
 
 There is a lot of [work to be done](https://github.com/Juanmamd/fgc/wiki/Work-to-be-done)
-Here you can find our prove of concepts, just rapid settings to test our ideas, not fully developed.
+
+Visit our proves of concept, just rapid settings to test our ideas, not fully developed.
