@@ -19,7 +19,7 @@ Objectives:
 * Cloud agnostics
 
 Main technologies and systems ([read about them](https://github.com/Juanmamd/fgc/wiki/Resources-and-references)):
-* FreeRTOS for L1
+* FreeRTOS or Mongoose for L1
 * Linux for L2 and L3
 * COAP and MQTT for things communications and interlayer messaging
 * Node-red on L2, deployed from L3 o even L4
