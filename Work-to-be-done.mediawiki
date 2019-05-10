@@ -19,3 +19,4 @@
 * lwM2M?
 * Distributed filesystem
 * Distributed DataBase
+* Progressive Web Applications? (https://www.xataka.com/basics/que-es-una-aplicacion-web-progresiva-o-pwa)
