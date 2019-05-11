@@ -21,3 +21,4 @@
 * Distributed DataBase
 * Progressive Web Applications? (https://www.xataka.com/basics/que-es-una-aplicacion-web-progresiva-o-pwa)
 * Select a data analytics on edge
+* Security model (access, authorization, trust, etc)
