@@ -8,8 +8,8 @@
 * Small storage capacity for data caching and code download
 
 ### Software and protocols
-* FreeRTOS is a must
-* CoAP preferable than MQTT
+* FreeRTOS/Mongoose, OpenWRT and similars
+* CoAP and MQTT
 * Autodiscovery and ZeroConf(mdns, dns-sd, ssdp, uPnp, etc)
 
 ### Functions
