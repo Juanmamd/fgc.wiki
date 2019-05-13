@@ -10,6 +10,8 @@ Fog architecture based on 5 layers or levels:
 * Layer 3 (L3): Real computers, MiniPC, local servers
 * Layer 4 (L4): Cloud
 
+Each layer has a [data model](https://github.com/Juanmamd/fgc/wiki/datamodel) and a communication paradigm.
+
 Objectives:
 * Open Source
 * Security by design
