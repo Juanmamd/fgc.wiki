@@ -12,6 +12,7 @@
 * Node-Red
 ** Deploy flow to L1
 ** Maybe flows deployed from L3
+* IoTivity, AllJoyn, XMPP.
 
 # Functions
 * Communications bridge (WIFI, zigbee, 4G, LoRA, BlueTooth, etc)
