@@ -25,3 +25,4 @@
 * Two separated planes:
 ** Control plane: maybe with MQTT (first thought)
 ** Data plane: probably with CoAP.
+** Use XMPP for M2M communications?
