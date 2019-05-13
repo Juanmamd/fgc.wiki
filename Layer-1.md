@@ -8,9 +8,10 @@
 * Small storage capacity for data caching and code download
 
 ### Software and protocols
-* FreeRTOS/Mongoose, OpenWRT and similars
+* FreeRTOS/Mongoose, OpenWRT and similars. Even Linux
 * CoAP and MQTT
 * Autodiscovery and ZeroConf(mdns, dns-sd, ssdp, uPnp, etc)
+* AllJoyn has to be chequed
 
 ### Functions
 * With Layer0
