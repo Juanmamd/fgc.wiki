@@ -24,7 +24,7 @@ Classes of Constrained Devices (KiB = 1024 bytes)
      | E2   | Lifetime energy-limited      | Non-replaceable primary     |
      |      |                              | battery                     |
      |      |                              |                             |
-     | E9   | No direct quantitative       | Mains-powered               |
+     | E3   | No direct quantitative       | Mains-powered               |
      |      | limitations to available     |                             |
      |      | energy                       |                             |
      +------+------------------------------+-----------------------------+
